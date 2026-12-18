@@ -1,7 +1,6 @@
 官网https://989xinye.github.io/barrel-b/
 
-已入驻爱发电
-Barrel - 专为 Mac 玩家打造的极简免费 Steam 容器
+已入驻爱发电Barrel - 专为 Mac 玩家打造的极简免费 Steam 容器
 
 【一句话简介】
 一个利用 AI 辅助、耗时 8 小时手搓的 Mac 运行 Windows Steam 的开源工具。
