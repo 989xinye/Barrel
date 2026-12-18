@@ -1,6 +1,4 @@
-【项目名称】
-官网
-https://989xinye.github.io/barrel-b/
+官网https://989xinye.github.io/barrel-b/
 
 已入驻爱发电
 Barrel - 专为 Mac 玩家打造的极简免费 Steam 容器
